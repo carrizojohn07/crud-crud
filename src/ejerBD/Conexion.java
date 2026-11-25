@@ -11,15 +11,10 @@ public class Conexion {
     public Connection getConnection() {
         Connection conexion = null;
         try {
-            Class.forName("com.mysql.cj.jdbc.Driver");
+            Class.forName("com.mysql.jdbc.Driver");
             conexion = DriverManager.getConnection(URL, usuario, contraseña);
         } catch (Exception ex) {
-            try {
-                Class.forName("com.mysql.jdbc.Driver");
-                conexion = DriverManager.getConnection(URL, usuario, contraseña);
-            } catch (Exception e) {
-                System.out.println("Error de conexion: " + e.getMessage());
-            }
+            System.out.println("Error: " + ex);
         }
         return conexion;
     }
