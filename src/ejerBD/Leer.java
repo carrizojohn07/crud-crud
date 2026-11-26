@@ -22,7 +22,7 @@ public class Leer {
             }
 
             if (band == 0) {
-                System.out.println("No existen registros.\n");
+                System.out.println("La tabla de alumnos esta vacia.\n");
             }
 
             conexion.close();

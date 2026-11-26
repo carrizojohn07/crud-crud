@@ -13,21 +13,22 @@ public class Principal {
         Eliminar eliminar = new Eliminar();
 
         do {
-            System.out.println("=============================");
-            System.out.println("      MENU CRUD ALUMNOS      ");
-            System.out.println("=============================");
-            System.out.println("1. Mostrar alumnos (Leer)");
-            System.out.println("2. Agregar alumno (Insertar)");
-            System.out.println("3. Modificar alumno (Update)");
-            System.out.println("4. Eliminar alumno (Delete)");
-            System.out.println("5. Salir");
-            System.out.print("Elija una opcion: ");
+            System.out.println("*********************************");
+            System.out.println("*     GESTION DE ALUMNOS        *");
+            System.out.println("*********************************");
+            System.out.println("[1] Listar alumnos");
+            System.out.println("[2] Cargar nuevo alumno");
+            System.out.println("[3] Editar datos de un alumno");
+            System.out.println("[4] Borrar alumno");
+            System.out.println("[5] Salir del sistema");
+            System.out.println("---------------------------------");
+            System.out.print("Ingrese una opcion: ");
 
             try {
                 opcion = entrada.nextInt();
             } catch (Exception e) {
                 entrada.nextLine();
-                System.out.println("Opcion no valida.\n");
+                System.out.println("Debe ingresar un numero.\n");
                 continue;
             }
 
@@ -45,10 +46,10 @@ public class Principal {
                     eliminar.eli();
                     break;
                 case 5:
-                    System.out.println("Programa finalizado.");
+                    System.out.println("Saliendo del sistema... Hasta luego!");
                     break;
                 default:
-                    System.out.println("Opcion incorrecta.\n");
+                    System.out.println("La opcion ingresada no existe, intente de nuevo.\n");
             }
         } while (opcion != 5);
     }

@@ -13,7 +13,7 @@ public class Modificar {
             Conexion con = new Conexion();
             Connection conexion = con.getConnection();
 
-            System.out.print("Ingrese el código del alumno a modificar: ");
+            System.out.print("Codigo del alumno que desea editar: ");
             int cod = entrada.nextInt();
 
             PreparedStatement ps = conexion.prepareStatement("select * from alumno where id = ?");
@@ -42,10 +42,10 @@ public class Modificar {
 
                 int resultado = ps.executeUpdate();
                 if (resultado > 0) {
-                    System.out.println("Registro modificado con exito.\n");
+                    System.out.println("Los datos se actualizaron correctamente.\n");
                 }
             } else {
-                System.out.println("No existe el registro.\n");
+                System.out.println("No se encontro ningun alumno con ese codigo.\n");
             }
 
             conexion.close();

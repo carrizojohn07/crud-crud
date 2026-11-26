@@ -12,7 +12,7 @@ public class Insertar {
             Conexion con = new Conexion();
             Connection conexion = con.getConnection();
 
-            System.out.println("--- Ingresar nuevo alumno ---");
+            System.out.println("----- ALTA DE ALUMNO -----");
             System.out.print("Nombre: ");
             String nombre = entrada.nextLine();
             System.out.print("Apellido: ");
@@ -27,9 +27,9 @@ public class Insertar {
 
             int resultado = ps.executeUpdate();
             if (resultado > 0) {
-                System.out.println("Alumno registrado con exito.\n");
+                System.out.println("El alumno se guardo correctamente.\n");
             } else {
-                System.out.println("No se pudo registrar el alumno.\n");
+                System.out.println("Error al guardar el alumno.\n");
             }
 
             conexion.close();
